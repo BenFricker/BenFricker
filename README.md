@@ -23,29 +23,10 @@
 
 ### Cybersecurity
 
-#### Network & Traffic Analysis
-
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![Nmap](https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logoColor=white)
 ![Scapy](https://img.shields.io/badge/Scapy-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-#### Web & Application Security
-
-![OWASP Top 10](https://img.shields.io/badge/OWASP_Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white)
-
-#### Reconnaissance
-
-![Shodan](https://img.shields.io/badge/Shodan-B80000?style=for-the-badge&logoColor=white)
-
-#### Offensive Testing (lab)
-
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![Hydra](https://img.shields.io/badge/Hydra-8B0000?style=for-the-badge&logoColor=white)
-![Hashcat](https://img.shields.io/badge/Hashcat-222222?style=for-the-badge&logoColor=white)
-
-#### Hardening & Platform
-
-![UFW](https://img.shields.io/badge/UFW-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 
 ## 🔥 Featured Projects
