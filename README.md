@@ -82,10 +82,6 @@ Full Stack web development prototype for managing airport lounge access
 - 🔐 **Secure-by-design engineering:** least-privilege agent tooling, threat modelling, audit logging, CI with dependency auditing and SBOMs
 - 🔬 **Deep learning:** PyTorch and computer vision
 
-## 📊 GitHub Analytics
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=BenFricker&theme=tokyonight&hide_border=true)
-
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/benfricker/)
