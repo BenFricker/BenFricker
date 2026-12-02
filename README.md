@@ -31,6 +31,13 @@
 
 ## 🔥 Featured Projects
 
+### 🛡️ [taintline](https://github.com/BenFricker/taintline) (in progress)
+
+Local-first AI agent that triages security alerts, wrapped in a harness of controls that defend against prompt injection hidden in log data. Each control is measured for how much it reduces attack success and what it costs.
+
+- **Tech:** Python, llama.cpp, Llama 3.1 8B (local), GitHub Actions CI with dependency auditing and SBOMs
+- **Status:** threat model in progress; first release (baseline results) planned for January 2027
+
 ### 🐕 [Dog Breed CNN Classifier](https://github.com/BenFricker/dog-breed-cnn-classifier)
 
 Deep learning model for classifying dog breeds using CNNs
