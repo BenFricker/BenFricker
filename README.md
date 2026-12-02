@@ -84,13 +84,7 @@ Full Stack web development prototype for managing airport lounge access
 
 ## 📊 GitHub Analytics
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BenFricker&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170">
-
 ![](https://github-readme-streak-stats.herokuapp.com/?user=BenFricker&theme=tokyonight&hide_border=true)
-
-## 📈 Contribution Activity
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=BenFricker&theme=tokyo-night&hide_border=true)
 
 ## 📫 Connect With Me
 
